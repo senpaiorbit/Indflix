@@ -2,14 +2,14 @@
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/IndStream.cs3",
         "status": 1,
-        "version": 128,
+        "version": 132,
         "name": "IndStream",
         "internalName": "IndStream",
         "authors": [
             "Indflix"
         ],
         "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-        "fileSize": 497618,
+        "fileSize": 495579,
         "repositoryUrl": "https://github.com/senpaiorbit/Indflix",
         "language": "hi",
         "tvTypes": [
@@ -19,7 +19,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-631047a1433eab2b2f8e37f1093581ab05f71caae3b1bbb16ad2e7fd14cfd251"
+        "fileHash": "sha256-6da798594e57ccc51455c928027f8d4af083c72536472df3aeb8edfaa4330d88"
     },
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/Multimovies.cs3",
@@ -31,7 +31,7 @@
             "Indflix"
         ],
         "description": "Fast and Multi-Language Provider",
-        "fileSize": 136184,
+        "fileSize": 138154,
         "repositoryUrl": "https://github.com/senpaiorbit/Indflix",
         "language": "hi",
         "tvTypes": [
@@ -43,7 +43,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Multimovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-c24390fdbbd2d24a4b89256050c8f9745c772af0c79c96ce85b39648550eef69"
+        "fileHash": "sha256-7a26ecd08c557db51d9777283819a8017453a93751685579eca952e8f9635e99"
     },
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/Vegamovies.cs3",
@@ -55,7 +55,7 @@
             "Indflix"
         ],
         "description": "CloudStream provider that scrapes Vegamovies (Hollywood + Bollywood) with TMDB metadata and live-fill download servers.",
-        "fileSize": 50840,
+        "fileSize": 51735,
         "repositoryUrl": "https://github.com/senpaiorbit/Indflix",
         "language": "hi",
         "tvTypes": [
@@ -64,6 +64,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3e25d93367441904c60c3fb7ed4e361dc0d84870ac2a8343a237786a7ca49483"
+        "fileHash": "sha256-4ee3dc2885fea3b13fa7a822bb540ee3e58a551b1c77c26d0fae0fea9cd9f49c"
     }
 ]
