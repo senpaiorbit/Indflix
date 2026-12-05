@@ -9,7 +9,7 @@
             "Indflix"
         ],
         "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-        "fileSize": 499339,
+        "fileSize": 500421,
         "repositoryUrl": "https://github.com/senpaiorbit/Indflix",
         "language": "hi",
         "tvTypes": [
@@ -17,9 +17,9 @@
             "TvSeries",
             "Live"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/senpaiorbit/Indflix/main/IndStream/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-bc4d6b35cf8d461aa07df7a42864dc1d26199184c8d5f557537c0a8558f2784c"
+        "fileHash": "sha256-664e84cb59ed01562adce9c7a5b1075f724adf77138d51fd3469fb991b66a72f"
     },
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/Multimovies.cs3",
@@ -41,9 +41,9 @@
             "AnimeMovie",
             "Cartoon"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Multimovies/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/senpaiorbit/Indflix/main/Multimovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d0064d3d6626c621c26d463ef35bf089b21dec041f89a55cd5b04dfc71a73240"
+        "fileHash": "sha256-d4f8513e9b255fdbf2f9b9be577fb40a647a0615ed7651a4af2384648bdd6579"
     },
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/Vegamovies.cs3",
@@ -62,8 +62,8 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/senpaiorbit/Indflix/main/Vegamovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-47a03fec4225336a136d3d25e15dc805473cf0bf54863ba56e3fda7caccb10d6"
+        "fileHash": "sha256-176f0277ec02ce3c0dd0020ce07af7dbc187961201cc2b899fe3e671f1144d92"
     }
 ]
