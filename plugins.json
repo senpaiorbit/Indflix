@@ -2,14 +2,14 @@
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/IndStream.cs3",
         "status": 1,
-        "version": 137,
+        "version": 138,
         "name": "IndStream",
         "internalName": "IndStream",
         "authors": [
             "Indflix"
         ],
         "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-        "fileSize": 512313,
+        "fileSize": 513781,
         "repositoryUrl": "https://github.com/senpaiorbit/Indflix",
         "language": "hi",
         "tvTypes": [
@@ -17,9 +17,9 @@
             "TvSeries",
             "Live"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/senpaiorbit/Indflix/main/IndStream/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5ed444d4a7abf5cb5ce952ef44176bc2f76bb1c71548ee2a509b0fde388b6938"
+        "fileHash": "sha256-c758229b34e6888d149a62aef31174d13f939cd479e9d919b98ef98fd4b57fa8"
     },
     {
         "url": "https://raw.githubusercontent.com/senpaiorbit/Indflix/builds/Vegamovies.cs3",
@@ -38,8 +38,8 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://raw.githubusercontent.com/senpaiorbit/Indflix/main/Vegamovies/icon.png",
+        "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-610f72dbba3594e897033f8b31797571f61984fcd17111957f7e1b3b53c8d9a7"
+        "fileHash": "sha256-1fdccc5bb0153aecc7f8969e95f87cd3e68f49c5928ed284db5b7218757d52e5"
     }
 ]
